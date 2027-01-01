@@ -31,8 +31,8 @@ full-stack-web        api-design          bot-development
 native-graphics       live-ops            performance-tuning
 
 mahfuj@github ~ % cat now.txt
-Turning my diffusion-model experiment into a research paper,
-including the parts that didn't work.
+Published my diffusion-model experiment as a preprint on
+Zenodo, including the parts that didn't work.
 ```
 
 ## `~/` stack
