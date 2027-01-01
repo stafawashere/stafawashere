@@ -16,7 +16,7 @@
 
 ```console
 mahfuj@github ~ % whoami
-Mahfuj Mustafa · 17 · New York City · class of 2027
+Mahfuj Mustafa · New York City · class of 2027
 
 mahfuj@github ~ % cat bio.txt
 High school senior in NYC. I figure out how things work by
@@ -67,13 +67,13 @@ including the parts that didn't work.
 
 | Project | What it is | Stack |
 | --- | --- | --- |
-| **[Allusion](https://github.com/stafawashere/allusion)** | I reverse-engineered the Roblox game *Rivals* and found seven exploits across its anti-cheat, combat and rendering. Every one was reported to the developers and patched before the repo went public. | `Lua` |
+| **[Allusion](https://github.com/stafawashere/allusion)** | I reverse-engineered the Roblox game *Rivals* and found six exploits across its anti-cheat, combat and rendering. Every one was reported to the developers and patched before the repo went public. | `Lua` |
 | **[Disky](https://github.com/stafawashere/disky)** | A Discord library I wrote from scratch in 9th grade. It talks to Discord directly over WebSockets and HTTP instead of wrapping another library. | `Python` |
 | **[Distribution Network](https://github.com/stafawashere/dms)** | A platform for distributors and the resellers under them. Each side logs into its own portal, with inventory tracking, bulk pricing tiers and a sales dashboard. | `Next.js` · `TS` · `Postgres` · `Prisma` |
 | **[shhhNYC](https://github.com/stafawashere/shhhNYC)** | A map of NYC cafes and workspaces that predicts how loud each one will be at a given hour, from city data, transit feeds, foot traffic and reviews. | `Next.js` · `FastAPI` · `PostGIS` |
-| **[Psychedelic Model](https://github.com/stafawashere/psychedelic-model-research)** | My research experiment. Five knobs, each mapped to a brain variable, drive Stable Diffusion to test whether weakening a model's priors reproduces the geometry and figures people report. Fractal patterns grew out of the noise on their own. The figures never showed up, and the write-up says so. | `Python` · `PyTorch` |
+| **[Psychedelic Vision Study](https://github.com/stafawashere/psychedelic-vision-study)** | I changed how a frozen Stable Diffusion model weighs a forest-road photo, its caption and its own previous frame, to see if the road would turn into organized geometry and come back. The road came back in all three runs. The peak only reached repeating texture, and the [preprint](https://doi.org/10.5281/zenodo.24592604) says so. | `Python` · `PyTorch` |
 | **[Spicetify Extensions](https://github.com/stafawashere/spicetify-release)** | Extensions for my own Spotify on the Comfy theme. They started as a fix for the layout a Spotify update broke, and now the album cover tints the whole app and spins as a disc that pulses on the beat. | `JS` · `Bash` |
-| **[mahfujmustafa.dev](https://github.com/stafawashere/stafawashere.github.io)** | My portfolio, built without a framework. It has a working shell with 35+ commands and an animated circuit board behind the page. | `JS` · `SVG` · `Canvas` |
+| **[mahfujmustafa.dev](https://github.com/stafawashere/stafawashere.github.io)** | My portfolio, with three case studies, an interactive version of the vision study and my résumé. | `Astro` · `TS` |
 | **[Sujood](https://github.com/stafawashere/sujood.online)** | A one-page guide to the eight positions of salah, with the Arabic, transliteration and English for each one and a Listen button for the recitations. Live at [sujood.online](https://sujood.online). | `JS` |
 
 ## `~/` stats
